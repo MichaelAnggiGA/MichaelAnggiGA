@@ -9,15 +9,7 @@
 
 ## About
 
-I am an engineer with a strong interest in low-level and systems programming.
-My professional background is in the engineering field, where I work with
-numerical modelling, simulation, and data analysis. Alongside my career, I
-pursue technology as a discipline in its own right — writing compilers, studying
-reverse engineering and security, working with embedded systems, and building
-tools from the ground up.
-
-I believe the best way to understand a system is to build it yourself. That
-philosophy led me to design and implement my own programming language.
+I am an engineer with a strong interest in math & physics
 
 ---
 
@@ -38,8 +30,8 @@ end modul
 ```
 
 Mike is designed around a single principle — *depth over breadth*. Rather than
-becoming a general-purpose language, it focuses entirely on numerical and
-scientific computation, and does that one thing well.
+becoming a general-purpose language, it focuses entirely on math and
+algorithm development, and does that one thing well.
 
 **Highlights**
 
@@ -50,31 +42,13 @@ scientific computation, and does that one thing well.
 - Terminal (ASCII) plotting and SVG export.
 - Portable across x86-64 Unix systems (Linux and FreeBSD).
 
-➡️ **[Explore the Mike repository](https://github.com/safetest-dev/mike-lang)**
+➡️ **[Explore the Mike repository](https://github.com/MichaelAnggiGA/mike-lang)**
 
 ---
 
 ## Areas of Focus
 
-- **Systems &amp; low-level programming** — C, C++, x86-64 assembly, compiler design
-- **Reverse engineering &amp; security** — binary analysis, malware analysis, penetration testing
-- **Embedded &amp; hardware** — microcontroller firmware, FPGA / RTL design
-- **Scientific computing** — numerical methods, simulation, and data analysis
-
----
-
-## Technical Writing &amp; Education
-
-I produce technical educational content, including a growing video tutorial
-series built around the Mike language, aimed at making programming and systems
-concepts approachable for newcomers.
-
----
-
-## Technologies
-
-`C` · `C++` · `x86-64 Assembly` · `Python` · `SystemVerilog` · `VHDL`
-`Linux` · `FreeBSD` · `Ghidra` · `Radare2` · `QEMU`
+Math & Algorithm
 
 ---
 
