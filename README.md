@@ -2,7 +2,7 @@
 
 <p align="center">
   Engineer &amp; Technology Enthusiast<br>
-  <sub>Systems programming · Reverse engineering · Scientific computing</sub>
+  <sub>Math · Physics · Scientific computing</sub>
 </p>
 
 ---
