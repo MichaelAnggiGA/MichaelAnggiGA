@@ -1,7 +1,7 @@
 <h1 align="center">Michael Anggi Gilang Angkasa</h1>
 
 <p align="center">
-  Engineer &amp; Technology Enthusiast<br>
+  Engineer(Oil & Gas) &amp; Technology Enthusiast<br>
   <sub>Math · Physics · Scientific computing</sub>
 </p>
 
