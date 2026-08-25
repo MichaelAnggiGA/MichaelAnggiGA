@@ -69,8 +69,6 @@ I produce technical educational content, including a growing video tutorial
 series built around the Mike language, aimed at making programming and systems
 concepts approachable for newcomers.
 
-- **YouTube:** [@safetestdev](https://youtube.com/@safetestdev)
-
 ---
 
 ## Technologies
